@@ -4,6 +4,18 @@
 
 ---
 
+## 界面预览
+
+| 浅色模式 | 深色模式 |
+| :---: | :---: |
+| ![浅色模式](docs/light.png) | ![深色模式](docs/dark.png) |
+
+**独立复制单条映射配置（完整 `frpc.toml` / `[[proxies]]` 片段 / 一行启动命令）：**
+
+![独立复制配置](docs/config-modal.png)
+
+---
+
 ## 核心特性
 
 - **零依赖部署**：后端仅使用 Python 3 标准库 + SQLite，无需安装 Node.js / Docker / 额外 pip 包。
