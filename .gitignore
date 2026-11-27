@@ -1,0 +1,13 @@
+# 二进制与运行时文件
+frps
+frpc
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# 敏感配置与数据库（公开发布模板默认忽略；若用于个人私有备份可自行取消注释）
+config.json
+frps.toml
+data/
+*.db
